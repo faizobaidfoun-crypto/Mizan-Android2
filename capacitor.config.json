@@ -1,0 +1,6 @@
+{
+  "appId": "com.mizan.finance",
+  "appName": "ميزان",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}

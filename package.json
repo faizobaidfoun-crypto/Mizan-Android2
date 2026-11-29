@@ -1,0 +1,9 @@
+{
+  "name": "mizan",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ميزان — إدارة مالية شخصية بالريال اليمني",
+  "scripts": { "test": "node engine.test.js", "serve": "npx serve www", "android:add": "npx cap add android", "android:sync": "npx cap sync android", "android:open": "npx cap open android" },
+  "dependencies": { "@capacitor/android": "^6.1.0", "@capacitor/core": "^6.1.0", "@capacitor/filesystem": "^6.0.0", "@capacitor/share": "^6.0.0" },
+  "devDependencies": { "@capacitor/assets": "^3.0.5", "@capacitor/cli": "^6.1.0" }
+}
